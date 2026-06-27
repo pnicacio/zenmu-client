@@ -1,0 +1,10 @@
+{
+  "version": "1.0.1",
+  "requires": "1.0.0",
+  "patch_url": "https://github.com/pnicacio/zenmu-client/releases/download/v1.0.1/patch-1.0.1.zip",
+  "patch_size_mb": 1,
+  "added": ["Data/novidade.txt"],
+  "modified": ["Data/test.txt"],
+  "deleted": [],
+  "hashes": {}
+}

@@ -1,0 +1,12 @@
+{
+  "latest_client": "1.0.1",
+  "latest_launcher": "1.0.0",
+  "launcher_url": "https://github.com/pnicacio/zenmu-client/releases/download/launcher-v1.0.0/ZenMu.exe",
+  "full_clients": [
+    {
+      "version": "1.0.0",
+      "url": "https://github.com/pnicacio/zenmu-client/releases/download/v1.0.0/client-full.zip",
+      "size_mb": 1
+    }
+  ]
+}
